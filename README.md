@@ -5,7 +5,16 @@ Updated by wootje
 <br>
 <br>
 <br>
-Added some new fingerprints so you can use the module for Android TV 11 & Android 13.
+Added some new fingerprints.
+<br>
+<br>
+Platform:	Available Android-versios:<br>
+Android	    14, 15, 16, 17<br>
+Android TV	8, 9, 10, 11, 12, 14<br>
+Google TV	10, 12, 14<br>
+<br>
+<br>
+Android TV & Google TV are Netflix certified devices.
 <br>
 <br>
 <br>
